@@ -9,7 +9,7 @@ const Hero = () => {
                         initial={{y:70, opacity:0,}}
                         animate={{ y:0, opacity: 1, }}
                         transition={{ duration: 0.5, delay: 0.2 }}
-                        className="text-center text-7xl max-w-5xl max-md:text-5xl mx-auto font-TitlingGothicFB text-white tracking-wider leading-none uppercase">THE
+                        className="text-center text-8xl max-w-5xl max-md:text-5xl mx-auto font-TitlingGothicFB text-white tracking-wide leading-none uppercase">THE
                         FIRST STREAMING APP DEDICATED TO <span
                             className="bg-gradient-to-r from-Orange-200 to-Orange-100 text-transparent bg-clip-text">ROCK & METAL!</span>
                     </motion.h1>

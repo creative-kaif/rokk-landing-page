@@ -94,14 +94,17 @@ const Pricing = () => {
                                     <div className="price-body col-span-6 max-md:col-span-1  border-r-2 max-md:border-r-0 max-md:border-b-2 border-black-250 min-w-xl">
                                         <h5 className="font-Poppins-Medium tracking-tight uppercase text-white text-4xl">ROKK HIFI</h5>
                                         <div className="rate">
-                                            <h4 className="text-Orange-200 max-md:text-4xl text-5xl mt-4 tracking-tight font-Poppins-Medium">€10.99
+
+                                            <h4 className="text-Orange-200 max-md:text-3xl text-4xl mt-4 tracking-tight font-Poppins-Medium">EUR <span className="line-through">10.99</span> 6.66 *
                                                 <span
                                                     className="font-Poppins-Regular text-xl text-black-150">/per month</span>
                                             </h4>
                                         </div>
+                                        <div className="text-orange text-sm mt-2">* Flat 39% discount on all our monthly plans.</div>
+                                        <div className="text-orange text-sm mt-2">* For the first three months after trial.</div>
                                         <p className=" mt-4 font-Poppins-Regular text-lg text-black-150">30 Days Free Trial</p>
                                         <div className="btn">
-                                            <div className="relative mt-12 max-md:mb-12">
+                                            <div className="relative mt-12 max-md:mb-12 mb-2">
                                                 <a href="https://services.rokk-api.com/"
                                                    className=" shadow-xl shadow-Orange-200/20 hover:shadow-Orange-200/30 font-Poppins-Bold  max-md:py-4 max-md:px-5 max-md:text-xs py-4 px-8 rounded-full bg-Orange-200  text-white tracking-[3px] uppercase text-md hover:text-black-400 hover:bg-gradient-to-r hover:from-Orange-200 hover:to-Orange-100 transition-all">START
                                                     YOUR FREE TRIAL</a>
